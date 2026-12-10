@@ -1,0 +1,3 @@
+# Secretos del backend: nunca se suben al repositorio
+backend/supabase/.env
+.env
